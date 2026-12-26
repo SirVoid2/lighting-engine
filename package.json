@@ -1,0 +1,11 @@
+{
+	"name": "lighting-engine",
+	"version": "1.0.0",
+	"description": "Part 1 of a reusable web graphics kit: photorealistic real-time light transport for three.js r160+.",
+	"type": "module",
+	"main": "index.js",
+	"exports": { ".": "./index.js", "./engine/*": "./engine/*" },
+	"sideEffects": false,
+	"peerDependencies": { "three": ">=0.160.0" },
+	"keywords": [ "three", "threejs", "webgl2", "global-illumination", "ssgi", "pcss", "ssr", "volumetric", "agx", "photorealistic" ]
+}
